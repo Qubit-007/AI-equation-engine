@@ -1,0 +1,595 @@
+{
+  "champion_expressions": {
+    "delta_nu": "0.0",
+    "g2": "-0.312820000000000",
+    "g3": "tanh(q_pk + q_vort - 0.2236510485)",
+    "delta_k": "tanh(q_p) - tanh(tanh(q_p*q_pk))"
+  },
+  "cases": {
+    "pehill_case_1p0": {
+      "baseline": {
+        "exit_code": 0,
+        "converged": true,
+        "wall_time_s": 8.35,
+        "final_Ux_res": 7.04914e-08,
+        "final_p_res": 7.36113e-08,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_baseline_pehill_case_1p0",
+        "metrics": {
+          "U_vec_RMSE": 0.002726005072309268,
+          "U1_RMSE": 0.0026057237398338616,
+          "U2_RMSE": 0.0007967018018065676,
+          "bubble_U_RMSE": 0.003290537525688322,
+          "x_r": 7.6793530551581854,
+          "k_RMSE": 1.5058304714877498e-05,
+          "x_r_ref": 7.198087396634867,
+          "xr_err_pct": 6.686021327669787,
+          "U_vec_imp_pct": 0.0,
+          "bubble_imp_pct": 0.0,
+          "converged": true
+        }
+      },
+      "qcr2000": {
+        "exit_code": 0,
+        "converged": true,
+        "wall_time_s": 24.94,
+        "final_Ux_res": 1.86969e-05,
+        "final_p_res": 8.29692e-06,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_qcr2000_pehill_case_1p0",
+        "metrics": {
+          "U_vec_RMSE": 0.0027448391116693836,
+          "U1_RMSE": 0.002617627935639559,
+          "U2_RMSE": 0.0008219440702317247,
+          "bubble_U_RMSE": 0.0032965235172566867,
+          "x_r": 7.720978576776443,
+          "k_RMSE": 1.5127784165232498e-05,
+          "x_r_ref": 7.198087396634867,
+          "xr_err_pct": 7.264307187851449,
+          "U_vec_imp_pct": -0.6909025794350709,
+          "bubble_imp_pct": -0.18191531084614798,
+          "converged": true
+        }
+      },
+      "sparta2020_raw": {
+        "exit_code": 136,
+        "converged": false,
+        "wall_time_s": 3.23,
+        "final_Ux_res": 1.0,
+        "final_p_res": 0.202548,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_sparta2020_raw_pehill_case_1p0",
+        "metrics": {
+          "converged": false,
+          "U_vec_RMSE": NaN
+        }
+      },
+      "sparta2020_clipped": {
+        "exit_code": 0,
+        "converged": true,
+        "wall_time_s": 21.77,
+        "final_Ux_res": 0.000308516,
+        "final_p_res": 0.000147219,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_sparta2020_clipped_pehill_case_1p0",
+        "metrics": {
+          "U_vec_RMSE": 0.003390266889274717,
+          "U1_RMSE": 0.0032317074367444938,
+          "U2_RMSE": 0.0010214709682034738,
+          "bubble_U_RMSE": 0.004420688771450763,
+          "x_r": 7.41247148174705,
+          "k_RMSE": 1.2907752528689772e-05,
+          "x_r_ref": 7.198087396634867,
+          "xr_err_pct": 2.978347904089194,
+          "U_vec_imp_pct": -24.367592845406417,
+          "bubble_imp_pct": -34.34549027141194,
+          "converged": true
+        }
+      },
+      "symbolicFrozenKW": {
+        "exit_code": 0,
+        "converged": true,
+        "wall_time_s": 19.74,
+        "final_Ux_res": 1.80428e-05,
+        "final_p_res": 7.40587e-06,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_symbolicFrozenKW_pehill_case_1p0",
+        "metrics": {
+          "U_vec_RMSE": 0.002843754646311458,
+          "U1_RMSE": 0.002710797715084153,
+          "U2_RMSE": 0.0008555364114941453,
+          "bubble_U_RMSE": 0.003439913331191038,
+          "x_r": 7.730301872628708,
+          "k_RMSE": 1.5059273409484866e-05,
+          "x_r_ref": 7.198087396634867,
+          "xr_err_pct": 7.39383181486033,
+          "U_vec_imp_pct": -4.319492109471423,
+          "bubble_imp_pct": -4.53955635930543,
+          "converged": true
+        }
+      },
+      "symbolicFullRk": {
+        "exit_code": 0,
+        "converged": true,
+        "wall_time_s": 24.84,
+        "final_Ux_res": 0.00011697,
+        "final_p_res": 2.69028e-05,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_symbolicFullRk_pehill_case_1p0",
+        "metrics": {
+          "U_vec_RMSE": 0.0022378401405069503,
+          "U1_RMSE": 0.0021365150834217576,
+          "U2_RMSE": 0.0006608011106643412,
+          "bubble_U_RMSE": 0.0024137882435145267,
+          "x_r": 7.627967689147671,
+          "k_RMSE": 8.88166023694541e-06,
+          "x_r_ref": 7.198087396634867,
+          "xr_err_pct": 5.972146055267052,
+          "U_vec_imp_pct": 17.907704455912143,
+          "bubble_imp_pct": 26.64456111894348,
+          "converged": true
+        }
+      }
+    },
+    "bump_h38": {
+      "baseline": {
+        "exit_code": 0,
+        "converged": true,
+        "wall_time_s": 39.61,
+        "final_Ux_res": 6.43738e-08,
+        "final_p_res": 3.26567e-09,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_baseline_bump_h38",
+        "metrics": {
+          "U_vec_RMSE": 3.14243977531366,
+          "U1_RMSE": 3.0491744057760304,
+          "U2_RMSE": 0.759909984559852,
+          "bubble_U_RMSE": 3.460132425356675,
+          "x_r": 0.3876055557265579,
+          "k_RMSE": 1.6620735677119258,
+          "x_r_ref": 0.32446855631127747,
+          "xr_err_pct": 19.45858795473243,
+          "U_vec_imp_pct": 0.0,
+          "bubble_imp_pct": 0.0,
+          "converged": true
+        }
+      },
+      "qcr2000": {
+        "exit_code": 0,
+        "converged": true,
+        "wall_time_s": 127.68,
+        "final_Ux_res": 1.27136e-05,
+        "final_p_res": 3.47985e-07,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_qcr2000_bump_h38",
+        "metrics": {
+          "U_vec_RMSE": 3.379669361067014,
+          "U1_RMSE": 3.277760551012414,
+          "U2_RMSE": 0.8236812249662585,
+          "bubble_U_RMSE": 3.722262277475925,
+          "x_r": 0.391559359670534,
+          "k_RMSE": 1.845308374731387,
+          "x_r_ref": 0.32446855631127747,
+          "xr_err_pct": 20.677135597353008,
+          "U_vec_imp_pct": -7.549216618787069,
+          "bubble_imp_pct": -7.575717339553245,
+          "converged": true
+        }
+      },
+      "sparta2020_raw": {
+        "exit_code": 136,
+        "converged": false,
+        "wall_time_s": 2.85,
+        "final_Ux_res": 1.0,
+        "final_p_res": 0.00627346,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_sparta2020_raw_bump_h38",
+        "metrics": {
+          "converged": false,
+          "U_vec_RMSE": NaN
+        }
+      },
+      "sparta2020_clipped": {
+        "exit_code": 0,
+        "converged": true,
+        "wall_time_s": 120.49,
+        "final_Ux_res": 0.000450391,
+        "final_p_res": 0.00020926,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_sparta2020_clipped_bump_h38",
+        "metrics": {
+          "U_vec_RMSE": 2.7708367477822513,
+          "U1_RMSE": 2.684535080229058,
+          "U2_RMSE": 0.6861542726530883,
+          "bubble_U_RMSE": 3.048603844818468,
+          "x_r": 0.3770844064474899,
+          "k_RMSE": 5.8055304994142185,
+          "x_r_ref": 0.32446855631127747,
+          "xr_err_pct": 16.21600895149164,
+          "U_vec_imp_pct": 11.825303079812166,
+          "bubble_imp_pct": 11.893434410845883,
+          "converged": true
+        }
+      },
+      "symbolicFrozenKW": {
+        "exit_code": 0,
+        "converged": true,
+        "wall_time_s": 96.74,
+        "final_Ux_res": 4.43843e-05,
+        "final_p_res": 1.11548e-06,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_symbolicFrozenKW_bump_h38",
+        "metrics": {
+          "U_vec_RMSE": 3.6187117363776786,
+          "U1_RMSE": 3.5079675755503055,
+          "U2_RMSE": 0.8883907472983181,
+          "bubble_U_RMSE": 3.9867565441617367,
+          "x_r": 0.4004570277590738,
+          "k_RMSE": 1.6622339130549397,
+          "x_r_ref": 0.32446855631127747,
+          "xr_err_pct": 23.4193637471907,
+          "U_vec_imp_pct": -15.156120566112685,
+          "bubble_imp_pct": -15.219767744894241,
+          "converged": true
+        }
+      },
+      "symbolicFullRk": {
+        "exit_code": 0,
+        "converged": true,
+        "wall_time_s": 128.01,
+        "final_Ux_res": 0.000140547,
+        "final_p_res": 5.35441e-06,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_symbolicFullRk_bump_h38",
+        "metrics": {
+          "U_vec_RMSE": 2.3862209497704825,
+          "U1_RMSE": 2.330052713806837,
+          "U2_RMSE": 0.5146890051331364,
+          "bubble_U_RMSE": 2.625809357599983,
+          "x_r": 0.34165085058336997,
+          "k_RMSE": 1.6383633459468283,
+          "x_r_ref": 0.32446855631127747,
+          "xr_err_pct": 5.295519068913643,
+          "U_vec_imp_pct": 24.064703848387868,
+          "bubble_imp_pct": 24.11246059955896,
+          "converged": true
+        }
+      }
+    },
+    "cbfs13700": {
+      "baseline": {
+        "exit_code": 0,
+        "converged": true,
+        "wall_time_s": 34.97,
+        "final_Ux_res": 1.23553e-10,
+        "final_p_res": 3.67102e-10,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_baseline_cbfs13700",
+        "metrics": {
+          "U_vec_RMSE": 0.08908363411724554,
+          "U1_RMSE": 0.08889728562160316,
+          "U2_RMSE": 0.005752043804587288,
+          "bubble_U_RMSE": 0.10237970583037716,
+          "x_r": 6.0157656964993125,
+          "k_RMSE": 0.0032989762629791176,
+          "x_r_ref": 4.332473441414028,
+          "xr_err_pct": 38.85291572695465,
+          "U_vec_imp_pct": 0.0,
+          "bubble_imp_pct": 0.0,
+          "converged": true
+        }
+      },
+      "qcr2000": {
+        "exit_code": 0,
+        "converged": true,
+        "wall_time_s": 123.35,
+        "final_Ux_res": 5.46511e-11,
+        "final_p_res": 2.19366e-10,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_qcr2000_cbfs13700",
+        "metrics": {
+          "U_vec_RMSE": 0.08985798323881541,
+          "U1_RMSE": 0.08962104115768221,
+          "U2_RMSE": 0.006515033756149872,
+          "bubble_U_RMSE": 0.106550429397252,
+          "x_r": 6.047467341595498,
+          "k_RMSE": 0.0033066728236150014,
+          "x_r_ref": 4.332473441414028,
+          "xr_err_pct": 39.5846373526004,
+          "U_vec_imp_pct": -0.8692383615050314,
+          "bubble_imp_pct": -4.073779596304861,
+          "converged": true
+        }
+      },
+      "sparta2020_raw": {
+        "exit_code": 136,
+        "converged": false,
+        "wall_time_s": 9.38,
+        "final_Ux_res": 1.0,
+        "final_p_res": 1.0,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_sparta2020_raw_cbfs13700",
+        "metrics": {
+          "converged": false,
+          "U_vec_RMSE": NaN
+        }
+      },
+      "sparta2020_clipped": {
+        "exit_code": 0,
+        "converged": true,
+        "wall_time_s": 122.55,
+        "final_Ux_res": 9.17493e-05,
+        "final_p_res": 0.00171985,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_sparta2020_clipped_cbfs13700",
+        "metrics": {
+          "U_vec_RMSE": 0.07976613868491267,
+          "U1_RMSE": 0.07959384059803,
+          "U2_RMSE": 0.004858357801143336,
+          "bubble_U_RMSE": 0.0677324958865688,
+          "x_r": 4.632340319916775,
+          "k_RMSE": 0.0028648779803458553,
+          "x_r_ref": 4.332473441414028,
+          "xr_err_pct": 6.921378343288274,
+          "U_vec_imp_pct": 10.459267321840338,
+          "bubble_imp_pct": 33.84187292080318,
+          "converged": true
+        }
+      },
+      "symbolicFrozenKW": {
+        "exit_code": 0,
+        "converged": true,
+        "wall_time_s": 85.75,
+        "final_Ux_res": 5.78933e-11,
+        "final_p_res": 1.89699e-10,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_symbolicFrozenKW_cbfs13700",
+        "metrics": {
+          "U_vec_RMSE": 0.09172644837268774,
+          "U1_RMSE": 0.09141923884187625,
+          "U2_RMSE": 0.007495574155649591,
+          "bubble_U_RMSE": 0.11872385557807787,
+          "x_r": 6.250105782483743,
+          "k_RMSE": 0.0032986822405562297,
+          "x_r_ref": 4.332473441414028,
+          "xr_err_pct": 44.261837193024775,
+          "U_vec_imp_pct": -2.966666415925423,
+          "bubble_imp_pct": -15.964247616397454,
+          "converged": true
+        }
+      },
+      "symbolicFullRk": {
+        "exit_code": 0,
+        "converged": true,
+        "wall_time_s": 119.47,
+        "final_Ux_res": 8.60816e-11,
+        "final_p_res": 3.69113e-10,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_symbolicFullRk_cbfs13700",
+        "metrics": {
+          "U_vec_RMSE": 0.07713227687220775,
+          "U1_RMSE": 0.0770376442090172,
+          "U2_RMSE": 0.0038090735749399143,
+          "bubble_U_RMSE": 0.04754353676019661,
+          "x_r": 4.557119954239028,
+          "k_RMSE": 0.002587582942859512,
+          "x_r_ref": 4.332473441414028,
+          "xr_err_pct": 5.185179225280611,
+          "U_vec_imp_pct": 13.415884256931266,
+          "bubble_imp_pct": 53.56156146906028,
+          "converged": true
+        }
+      }
+    },
+    "squareDuct_Re_2000": {
+      "baseline": {
+        "exit_code": 0,
+        "converged": true,
+        "wall_time_s": 12.53,
+        "final_Ux_res": 9.25315e-11,
+        "final_p_res": 0.0150804,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_baseline_squareDuct_Re_2000",
+        "metrics": {
+          "U_vec_RMSE": 0.043722977231557256,
+          "Ux_RMSE": 0.04348966968872287,
+          "sec_max": 4.978553015403895e-16,
+          "sec_rms": 2.4093962591298603e-17,
+          "sec_ref_max": 0.009796428617242408,
+          "sec_ref_rms": 0.004510805732577357,
+          "sec_vec_RMSE": 0.004510805732577358,
+          "sec_cosine_sim": -0.02781453745778913,
+          "k_RMSE": 0.0009891292157885381,
+          "Ux_imp_pct": 0.0,
+          "sec_imp_pct": 0.0,
+          "converged": true
+        }
+      },
+      "qcr2000": {
+        "exit_code": 0,
+        "converged": true,
+        "wall_time_s": 58.14,
+        "final_Ux_res": 6.81439e-06,
+        "final_p_res": 2.96384e-05,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_qcr2000_squareDuct_Re_2000",
+        "metrics": {
+          "U_vec_RMSE": 0.021675200070508868,
+          "Ux_RMSE": 0.021602013134923697,
+          "sec_max": 0.007335186364380936,
+          "sec_rms": 0.003905100736744957,
+          "sec_ref_max": 0.009796428617242408,
+          "sec_ref_rms": 0.004510805732577357,
+          "sec_vec_RMSE": 0.0017796984618669606,
+          "sec_cosine_sim": 0.9205102440891821,
+          "k_RMSE": 0.000999502167399375,
+          "Ux_imp_pct": 50.328403757627925,
+          "sec_imp_pct": 60.54588542765536,
+          "converged": true
+        }
+      },
+      "sparta2020_raw": {
+        "exit_code": 136,
+        "converged": false,
+        "wall_time_s": 21.58,
+        "final_Ux_res": 1.0,
+        "final_p_res": 1.0,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_sparta2020_raw_squareDuct_Re_2000",
+        "metrics": {
+          "converged": false,
+          "U_vec_RMSE": NaN
+        }
+      },
+      "sparta2020_clipped": {
+        "exit_code": 0,
+        "converged": true,
+        "wall_time_s": 56.48,
+        "final_Ux_res": 0.00197066,
+        "final_p_res": 0.0073013,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_sparta2020_clipped_squareDuct_Re_2000",
+        "metrics": {
+          "U_vec_RMSE": 0.11857133305964047,
+          "Ux_RMSE": 0.10229398790485668,
+          "sec_max": 0.3192334929401362,
+          "sec_rms": 0.05852270678775133,
+          "sec_ref_max": 0.009796428617242408,
+          "sec_ref_rms": 0.004510805732577357,
+          "sec_vec_RMSE": 0.05995916161906555,
+          "sec_cosine_sim": -0.28381675659646627,
+          "k_RMSE": 0.031597310581872366,
+          "Ux_imp_pct": -135.21445124100842,
+          "sec_imp_pct": -1229.2339589363437,
+          "converged": true
+        }
+      },
+      "symbolicFrozenKW": {
+        "exit_code": 0,
+        "converged": true,
+        "wall_time_s": 39.36,
+        "final_Ux_res": 5.27918e-08,
+        "final_p_res": 7.03213e-08,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_symbolicFrozenKW_squareDuct_Re_2000",
+        "metrics": {
+          "U_vec_RMSE": 0.02958604195072714,
+          "Ux_RMSE": 0.02943440236321933,
+          "sec_max": 0.004485800567033715,
+          "sec_rms": 0.0017995171912307195,
+          "sec_ref_max": 0.009796428617242408,
+          "sec_ref_rms": 0.004510805732577357,
+          "sec_vec_RMSE": 0.002991627622264253,
+          "sec_cosine_sim": 0.901521706747774,
+          "k_RMSE": 0.0009891292176691414,
+          "Ux_imp_pct": 32.31863434720028,
+          "sec_imp_pct": 33.6786419184824,
+          "converged": true
+        }
+      },
+      "symbolicFullRk": {
+        "exit_code": 0,
+        "converged": true,
+        "wall_time_s": 55.43,
+        "final_Ux_res": 3.24232e-09,
+        "final_p_res": 1.01861e-08,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_symbolicFullRk_squareDuct_Re_2000",
+        "metrics": {
+          "U_vec_RMSE": 0.037157887591157304,
+          "Ux_RMSE": 0.03709132973094797,
+          "sec_max": 0.00478330867417105,
+          "sec_rms": 0.002546220693047659,
+          "sec_ref_max": 0.009796428617242408,
+          "sec_ref_rms": 0.004510805732577357,
+          "sec_vec_RMSE": 0.0022230314948685206,
+          "sec_cosine_sim": 0.9528852031004059,
+          "k_RMSE": 0.001065812328117455,
+          "Ux_imp_pct": 14.712321347968372,
+          "sec_imp_pct": 50.71764055779149,
+          "converged": true
+        }
+      }
+    },
+    "fp_case": {
+      "baseline": {
+        "exit_code": 0,
+        "converged": true,
+        "wall_time_s": 16.85,
+        "final_Ux_res": 9.2659952e-08,
+        "final_p_res": 3.2197622e-06,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_baseline_fp_case",
+        "metrics": {
+          "converged": true,
+          "fp_2000_Uplus_RMSE_vs_DNS": 0.3097286698627651,
+          "fp_2000_Cf": 0.003241535997112449,
+          "fp_2000_Re_theta": 1918.6065792689942,
+          "fp_3630_Uplus_RMSE_vs_DNS": 0.3269044104088142,
+          "fp_3630_Cf": 0.0029047219439112277,
+          "fp_3630_Re_theta": 3577.4595648471873,
+          "mean_Uplus_RMSE_vs_DNS": 0.31831654013578964
+        }
+      },
+      "qcr2000": {
+        "exit_code": 0,
+        "converged": true,
+        "wall_time_s": 51.25,
+        "final_Ux_res": 4.8537026e-07,
+        "final_p_res": 7.1785648e-06,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_qcr2000_fp_case",
+        "metrics": {
+          "converged": true,
+          "fp_2000_Uplus_RMSE_vs_DNS": 0.3085096561727503,
+          "fp_2000_Cf": 0.0032322621944962204,
+          "fp_2000_Re_theta": 1930.3575425318422,
+          "fp_3630_Uplus_RMSE_vs_DNS": 0.32636633047470803,
+          "fp_3630_Cf": 0.0028976742445885914,
+          "fp_3630_Re_theta": 3597.4119421739147,
+          "mean_Uplus_RMSE_vs_DNS": 0.31743799332372913
+        }
+      },
+      "sparta2020_raw": {
+        "exit_code": 136,
+        "converged": false,
+        "wall_time_s": 0.78,
+        "final_Ux_res": 1.0,
+        "final_p_res": 1.0,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_sparta2020_raw_fp_case",
+        "metrics": {
+          "converged": false,
+          "U_vec_RMSE": NaN
+        }
+      },
+      "sparta2020_clipped": {
+        "exit_code": 0,
+        "converged": true,
+        "wall_time_s": 54.67,
+        "final_Ux_res": 6.7621639e-06,
+        "final_p_res": 8.2825179e-05,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_sparta2020_clipped_fp_case",
+        "metrics": {
+          "converged": true,
+          "fp_2000_Uplus_RMSE_vs_DNS": 0.8826801302690084,
+          "fp_2000_Cf": 0.003896792658460451,
+          "fp_2000_Re_theta": 1871.1066692890356,
+          "fp_3630_Uplus_RMSE_vs_DNS": 0.9892780085251658,
+          "fp_3630_Cf": 0.0034304700418772258,
+          "fp_3630_Re_theta": 3775.4386026917964,
+          "mean_Uplus_RMSE_vs_DNS": 0.9359790693970871
+        }
+      },
+      "symbolicFrozenKW": {
+        "exit_code": 0,
+        "converged": true,
+        "wall_time_s": 41.28,
+        "final_Ux_res": 8.1443156e-07,
+        "final_p_res": 1.9964055e-07,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_symbolicFrozenKW_fp_case",
+        "metrics": {
+          "converged": true,
+          "fp_2000_Uplus_RMSE_vs_DNS": 0.3026919012687168,
+          "fp_2000_Cf": 0.0032306866096900996,
+          "fp_2000_Re_theta": 1932.4293032220498,
+          "fp_3630_Uplus_RMSE_vs_DNS": 0.3194171950530071,
+          "fp_3630_Cf": 0.002898044295157018,
+          "fp_3630_Re_theta": 3601.466891235767,
+          "mean_Uplus_RMSE_vs_DNS": 0.311054548160862
+        }
+      },
+      "symbolicFullRk": {
+        "exit_code": 0,
+        "converged": true,
+        "wall_time_s": 63.3,
+        "final_Ux_res": 6.9943693e-06,
+        "final_p_res": 0.00012462406,
+        "out_dir": "C:\\Users\\shado\\OneDrive\\Documentos\\Another try at it\\Longshot\\.worktrees\\synthesizer-paper\\results_paper\\_of_full\\full_symbolicFullRk_fp_case",
+        "metrics": {
+          "converged": true,
+          "fp_2000_Uplus_RMSE_vs_DNS": 1.8484842533275077,
+          "fp_2000_Cf": 0.004341394262305472,
+          "fp_2000_Re_theta": 2108.818998322003,
+          "fp_3630_Uplus_RMSE_vs_DNS": 2.0679990638138293,
+          "fp_3630_Cf": 0.004023208772289555,
+          "fp_3630_Re_theta": 3428.0729997711624,
+          "mean_Uplus_RMSE_vs_DNS": 1.9582416585706683
+        }
+      }
+    }
+  }
+}
